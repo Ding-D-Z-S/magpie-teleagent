@@ -15,7 +15,7 @@ magpie plugin login teleagent
 
 | 能力 | 说明 |
 |---|---|
-| 模型 | `chat-flagship` / `chat-pro` / `chat-lite` / `chat-flash` / `chat-nano` |
+| 模型 | `chat-flagship` / `chat-pro` / `chat-lite` / `chat-flash` / `chat-nano` / `xing4.1-preview`（限时免费） |
 | 协议 | magpie 以 `@ai-sdk/openai-compatible` 发请求，插件翻译成网关格式并签名 |
 | 流式 | 网关 SSE 原样透传（OpenAI `chat.completion.chunk`） |
 | 工具调用 | `tools` / `tool_choice` / `parallel_tool_calls` 等原样透传 |
@@ -237,6 +237,7 @@ TeleAgent 网关的 usage 有三个坑，插件逐个绕过了：
 | 0.3.3 | 非流式 usage 字段归一 |
 | 0.3.4 | 流式 usage 字段归一 |
 | 0.3.5 | 流式请求带 `include_usage`，修复 chat-pro/chat-lite 无 usage |
+| 0.4.10 | 新增 `xing4.1-preview`（星辰语义大模型，285B，限时免费；reasoning 较重，建议 max_tokens ≥ 500） |
 
 ## 目录结构
 
